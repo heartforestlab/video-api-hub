@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-api-hub"
+version = "0.1.0"
+description = "视频平台公开数据接口统一封装库：B站/YouTube/TikTok/抖音/快手/微博，一套模型调用多个数据源"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["video", "api", "bilibili", "youtube", "tiktok", "douyin", "kuaishou", "weibo"]
+dependencies = [
+    "requests>=2.31",
+    "urllib3>=2.0",
+]
+
+[project.optional-dependencies]
+extractors = ["yt-dlp"]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/heartforestlab/video-api-hub"
+Repository = "https://github.com/heartforestlab/video-api-hub"
+
+[tool.setuptools.packages.find]
+include = ["videoapi*"]
+
+[tool.pytest.ini_options]
+markers = [
+    "live: 需要联网的真实接口连通性测试",
+]
+testpaths = ["tests"]

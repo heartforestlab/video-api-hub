@@ -1,0 +1,54 @@
+MIT License
+
+Copyright (c) 2026 heartforestlab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+重要说明 / IMPORTANT NOTICE
+
+本库封装的是各视频平台网页端公开接口与 yt-dlp 开源 extractor，
+并非这些平台的官方开放 API，也不代表与这些平台有任何关联或授权。
+这些接口无 SLA 保证，可能随时变更、限频或停止服务。
+
+本库仅供个人学习与技术研究使用。使用者应自行遵守目标平台的服务条款，
+不得用于抓取受版权保护的内容、商业分发或任何违法用途，
+并自行承担使用本库所产生的全部后果。
+
+本库不提供视频下载功能，也不鼓励绕过平台正版保护（会员/付费/DRM）。
+涉及版权内容请通过平台官方渠道获取授权。
+
+---
+
+附加声明 / ADDITIONAL NOTICES
+
+1. 版权归属 / Copyright
+   本项目的源代码、文档与接口封装逻辑版权归作者 heartforestlab 所有（© 2026）。
+   接口返回的视频数据、封面、元信息等知识产权归各视频平台及原作者所有，
+   本库不主张对上游数据的任何权利。
+
+2. 署名与出处请求 / Attribution Request
+   转载、引用或基于本项目二次开发时，请保留本版权声明，并注明：
+   - 原作者 heartforestlab (https://github.com/heartforestlab)
+   - 原始仓库 https://github.com/heartforestlab/video-api-hub
+
+3. 依赖与数据来源 / Dependencies & Sources
+   本库基于 requests 等开源组件；多平台解析能力依赖 yt-dlp（Unlicense，
+   详见其自身许可）。各平台接口归对应平台所有，本库与平台无任何关联或背书。
